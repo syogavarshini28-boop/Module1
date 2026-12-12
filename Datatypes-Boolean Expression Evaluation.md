@@ -1,5 +1,5 @@
 
-# Ex 1:Datatypes-Boolean Expression Evaluation in Python
+# 2. Datatypes-Boolean Expression Evaluation in Python
 ## NAME: S.YOGAVARSHINI
 ## REF NO: 26017818
 
